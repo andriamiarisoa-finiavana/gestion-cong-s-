@@ -1,0 +1,20 @@
+
+Dans terminal
+Lancement  Backend: cd Backend 
+et puis tape "npm start"
+ 
+ Dans terminal 2 
+ lancer: cd Frontend
+ et puis "npm run dev"
+
+
+Utilisateur :
+Administrateur: Admin
+mot de passe: admin456
+
+Personnel: Valiha
+mot de passe: Valiha123
+
+Personnel: Rija 
+mot de passe: Rija123
+
